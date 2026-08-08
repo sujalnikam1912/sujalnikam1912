@@ -69,11 +69,6 @@ A professional portfolio website showcasing my skills, projects, resume, and con
 
 **Technologies:** Python, Django, HTML, CSS
 
-### 🎫 BookMyTicket
-
-A ticket booking system with database management and payment functionality.
-
-**Technologies:** Python, Django, MySQL
 
 ---
 
