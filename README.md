@@ -88,7 +88,7 @@ A professional portfolio website showcasing my skills, projects, resume, and con
 
 ## 🌐 Connect With Me
 
-📧 **Email:** Add your professional email here
+📧 **Email:** sujalnikam1912@gmail.com
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sujal-nikam-989b52407)
 
